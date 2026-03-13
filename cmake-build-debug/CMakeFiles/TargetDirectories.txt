@@ -1,0 +1,3 @@
+C:/Users/Familijo VI Ste/Desktop/VTS/PRVA_GODINA/DRUGI_SEMESTAR/PROGRAMIRANJE/RESENI_BLANKETI/cmake-build-debug/CMakeFiles/RESENI_BLANKETI.dir
+C:/Users/Familijo VI Ste/Desktop/VTS/PRVA_GODINA/DRUGI_SEMESTAR/PROGRAMIRANJE/RESENI_BLANKETI/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/Familijo VI Ste/Desktop/VTS/PRVA_GODINA/DRUGI_SEMESTAR/PROGRAMIRANJE/RESENI_BLANKETI/cmake-build-debug/CMakeFiles/rebuild_cache.dir
